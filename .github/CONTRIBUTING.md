@@ -4,7 +4,7 @@ The way to take part is to **open an issue**: something that broke, an idea, or 
 
 ## Open an issue
 
-[Open an issue](https://github.com/rafaelmatosdasilva/rms-figma-tokens-to-ink/issues/new/choose) and pick the form that fits:
+[Open an issue](https://github.com/rafaelmatosdasilva/rms-tokens-to-ink/issues/new/choose) and pick the form that fits:
 
 | Form | Use it when |
 |---|---|
@@ -13,7 +13,7 @@ The way to take part is to **open an issue**: something that broke, an idea, or 
 
 - **One thing per issue,** and say what you were trying to do.
 - **Keep it anonymous:** never share a private or client file. Describe it, or show the problem on a demo file.
-- **A question** goes to [Discussions](https://github.com/rafaelmatosdasilva/rms-figma-tokens-to-ink/discussions).
+- **A question** goes to [Discussions](https://github.com/rafaelmatosdasilva/rms-tokens-to-ink/discussions).
 
 ## What happens to your issue
 

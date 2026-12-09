@@ -1,5 +1,5 @@
 {
-  "name": "rms-figma-tokens-to-ink",
+  "name": "rms-tokens-to-ink",
   "version": "6",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
   "description": "Tokens to Ink, a Figma plugin for design system work.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rafaelmatosdasilva/rms-figma-tokens-to-ink.git"
+    "url": "https://github.com/rafaelmatosdasilva/rms-tokens-to-ink.git"
   },
   "packageManager": "pnpm@10.33.2",
   "scripts": {
