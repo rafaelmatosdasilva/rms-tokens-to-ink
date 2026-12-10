@@ -22,7 +22,7 @@
     "build:web": "rms-build-web"
   },
   "dependencies": {
-    "@rms/ds-core": "github:rafaelmatosdasilva/rms-ds-figma-plugins#v2.0.34"
+    "@rms/ds-core": "github:rafaelmatosdasilva/rms-ds-figma-plugins#v2.0.35"
   },
   "devDependencies": {
     "vitest": "^2.1.0"
