@@ -26,5 +26,10 @@
   },
   "devDependencies": {
     "vitest": "^2.1.0"
+  },
+  "rmsWeb": {
+    "picture": {
+      "select": "Components / badge"
+    }
   }
 }
